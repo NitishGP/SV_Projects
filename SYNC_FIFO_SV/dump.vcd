@@ -1,0 +1,1150 @@
+$date
+	Wed Aug 13 02:12:20 2025
+$end
+$version
+	QuestaSim Version 2024.3_1
+$end
+$timescale
+	1ns
+$end
+
+$scope module top $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+
+$scope module dut $end
+$var integer 32 # i $end
+$var wire 1 $ clk $end
+$var wire 1 % rd_en $end
+$var wire 1 & rst $end
+$var wire 1 ' wdata [7] $end
+$var wire 1 ( wdata [6] $end
+$var wire 1 ) wdata [5] $end
+$var wire 1 * wdata [4] $end
+$var wire 1 + wdata [3] $end
+$var wire 1 , wdata [2] $end
+$var wire 1 - wdata [1] $end
+$var wire 1 . wdata [0] $end
+$var wire 1 / wr_en $end
+$var parameter 32 0 DEPTH $end
+$var parameter 32 1 PTR_WIDTH $end
+$var parameter 32 2 WIDTH $end
+$var reg 1 3 empty $end
+$var reg 1 4 full $end
+$var reg 1 5 overflow $end
+$var reg 3 6 rd_ptr [2:0] $end
+$var reg 1 7 rd_toggle_f $end
+$var reg 8 8 rdata [7:0] $end
+$var reg 1 9 underflow $end
+$var reg 3 : wr_ptr [2:0] $end
+$var reg 1 ; wr_toggle_f $end
+$upscope $end
+
+$scope module dut_assert $end
+$var wire 1 $ clk $end
+$var wire 1 < rd_en $end
+$var wire 1 & rst $end
+$var wire 1 = wdata [7] $end
+$var wire 1 > wdata [6] $end
+$var wire 1 ? wdata [5] $end
+$var wire 1 @ wdata [4] $end
+$var wire 1 A wdata [3] $end
+$var wire 1 B wdata [2] $end
+$var wire 1 C wdata [1] $end
+$var wire 1 D wdata [0] $end
+$var wire 1 E wr_en $end
+$var parameter 32 F DEPTH $end
+$var parameter 32 G PTR_WIDTH $end
+$var parameter 32 H WIDTH $end
+$var reg 1 I empty $end
+$var reg 1 J full $end
+$var reg 1 K overflow $end
+$var reg 8 L rdata [7:0] $end
+$var reg 1 M underflow $end
+
+$scope begin RDEN_DATA $end
+$upscope $end
+
+$scope begin RD_EMPTY $end
+$upscope $end
+
+$scope begin RD_UNDERFLOW $end
+$upscope $end
+
+$scope begin RST_READ $end
+$upscope $end
+
+$scope begin RST_WREN $end
+$upscope $end
+
+$scope begin WREN_DATA $end
+$upscope $end
+
+$scope begin WR_FULL $end
+$upscope $end
+
+$scope begin WR_OVERFLOW $end
+$upscope $end
+$upscope $end
+
+$scope module pif $end
+$var wire 1 $ clk $end
+$var wire 1 & rst $end
+$var reg 1 N empty $end
+$var reg 1 O full $end
+$var reg 1 P overflow $end
+$var reg 1 Q rd_en $end
+$var reg 8 R rdata [7:0] $end
+$var reg 1 S underflow $end
+$var reg 8 T wdata [7:0] $end
+$var reg 1 U wr_en $end
+
+$scope function print $end
+$upscope $end
+
+$scope begin bfm_cb $end
+$var event 1 V bfm_cb_event $end
+$var reg 1 W empty $end
+$var reg 1 X full $end
+$var reg 1 Y overflow $end
+$var reg 1 Z rd_en $end
+$var reg 8 [ rdata [7:0] $end
+$var reg 1 \ underflow $end
+$var reg 8 ] wdata [7:0] $end
+$var reg 1 ^ wr_en $end
+$upscope $end
+
+$scope begin mon_cb $end
+$var event 1 _ mon_cb_event $end
+$var reg 1 ` empty $end
+$var reg 1 a full $end
+$var reg 1 b overflow $end
+$var reg 1 c rd_en $end
+$var reg 8 d rdata [7:0] $end
+$var reg 1 e underflow $end
+$var reg 8 f wdata [7:0] $end
+$var reg 1 g wr_en $end
+$upscope $end
+$upscope $end
+$upscope $end
+
+$scope begin design_sv_unit $end
+$var parameter 32 h DEPTH $end
+$var parameter 32 i WIDTH $end
+$var reg 1 j empty $end
+$var reg 1 k full $end
+$var reg 1 l overflow $end
+$var reg 1 m rd_en $end
+$var reg 8 n rdata [7:0] $end
+$var reg 1 o underflow $end
+$var reg 8 p wdata [7:0] $end
+$var reg 1 q wr_en $end
+$upscope $end
+
+$scope begin std $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+x/
+x%
+x.
+x-
+x,
+x+
+x*
+x)
+x(
+x'
+xE
+x<
+xD
+xC
+xB
+xA
+x@
+x?
+x>
+x=
+1&
+0$
+0!
+1"
+b1000 h
+b1000 i
+0j
+0k
+0l
+0m
+b0 n
+0o
+b0 p
+0q
+bx #
+b1000 0
+b11 1
+b1000 2
+x3
+x4
+x5
+bx 6
+x7
+bx 8
+x9
+bx :
+x;
+b1000 F
+b11 G
+b1000 H
+xI
+xJ
+xK
+bx L
+xM
+xN
+xO
+xP
+xQ
+bx R
+xS
+bx T
+xU
+1V
+xW
+xX
+xY
+xZ
+bx [
+x\
+bx ]
+x^
+1_
+x`
+xa
+xb
+xc
+bx d
+xe
+bx f
+xg
+$end
+#5
+1!
+1$
+b0 8
+04
+03
+05
+09
+0;
+07
+b0 :
+b0 6
+b1000 #
+0S
+0P
+0N
+0O
+b0 R
+b0 L
+0J
+0I
+0K
+0M
+13
+1N
+1I
+1V
+1_
+#10
+0!
+0$
+#15
+1!
+1$
+03
+b1000 #
+0"
+0N
+0&
+0I
+b0 [
+b0 d
+0X
+0a
+1W
+1`
+0Y
+0b
+0\
+0e
+1V
+1_
+1U
+0Q
+b1001111 T
+1E
+1/
+0<
+0%
+1.
+1-
+1,
+1+
+0*
+0)
+1(
+0'
+1D
+1C
+1B
+1A
+0@
+0?
+1>
+0=
+#20
+0!
+0$
+#25
+1!
+1$
+b1 :
+b1001111 f
+0c
+1g
+0W
+0`
+1V
+1_
+b1001111 p
+1q
+0U
+b0 T
+0E
+0/
+0.
+0-
+0,
+0+
+0(
+0D
+0C
+0B
+0A
+0>
+#30
+0!
+0$
+#35
+1!
+1$
+b0 f
+0g
+1V
+1_
+1U
+b101011 T
+1E
+1/
+1.
+1-
+1+
+1)
+1D
+1C
+1A
+1?
+#40
+0!
+0$
+#45
+1!
+1$
+b10 :
+b101011 f
+1g
+1V
+1_
+b101011 p
+0U
+b0 T
+0E
+0/
+0.
+0-
+0+
+0)
+0D
+0C
+0A
+0?
+#50
+0!
+0$
+#55
+1!
+1$
+b0 f
+0g
+1V
+1_
+1U
+b111000 T
+1E
+1/
+1+
+1*
+1)
+1A
+1@
+1?
+#60
+0!
+0$
+#65
+1!
+1$
+b11 :
+b111000 f
+1g
+1V
+1_
+b111000 p
+0U
+b0 T
+0E
+0/
+0+
+0*
+0)
+0A
+0@
+0?
+#70
+0!
+0$
+#75
+1!
+1$
+b0 f
+0g
+1V
+1_
+1U
+b11110110 T
+1E
+1/
+1-
+1,
+1*
+1)
+1(
+1'
+1C
+1B
+1@
+1?
+1>
+1=
+#80
+0!
+0$
+#85
+1!
+1$
+b100 :
+b11110110 f
+1g
+1V
+1_
+b11110110 p
+0U
+b0 T
+0E
+0/
+0-
+0,
+0*
+0)
+0(
+0'
+0C
+0B
+0@
+0?
+0>
+0=
+#90
+0!
+0$
+#95
+1!
+1$
+b0 f
+0g
+1V
+1_
+1U
+b10011011 T
+1E
+1/
+1.
+1-
+1+
+1*
+1'
+1D
+1C
+1A
+1@
+1=
+#100
+0!
+0$
+#105
+1!
+1$
+b101 :
+b10011011 f
+1g
+1V
+1_
+b10011011 p
+0U
+b0 T
+0E
+0/
+0.
+0-
+0+
+0*
+0'
+0D
+0C
+0A
+0@
+0=
+#110
+0!
+0$
+#115
+1!
+1$
+b0 f
+0g
+1V
+1_
+1U
+b10101101 T
+1E
+1/
+1.
+1,
+1+
+1)
+1'
+1D
+1B
+1A
+1?
+1=
+#120
+0!
+0$
+#125
+1!
+1$
+b110 :
+b10101101 f
+1g
+1V
+1_
+b10101101 p
+0U
+b0 T
+0E
+0/
+0.
+0,
+0+
+0)
+0'
+0D
+0B
+0A
+0?
+0=
+#130
+0!
+0$
+#135
+1!
+1$
+b0 f
+0g
+1V
+1_
+1U
+b11000011 T
+1E
+1/
+1.
+1-
+1(
+1'
+1D
+1C
+1>
+1=
+#140
+0!
+0$
+#145
+1!
+1$
+b111 :
+b11000011 f
+1g
+1V
+1_
+b11000011 p
+0U
+b0 T
+0E
+0/
+0.
+0-
+0(
+0'
+0D
+0C
+0>
+0=
+#150
+0!
+0$
+#155
+1!
+1$
+b0 f
+0g
+1V
+1_
+1U
+b1111101 T
+1E
+1/
+1.
+1,
+1+
+1*
+1)
+1(
+1D
+1B
+1A
+1@
+1?
+1>
+#160
+0!
+0$
+#165
+1!
+1$
+1;
+b0 :
+14
+1O
+1J
+b1111101 f
+1g
+1V
+1_
+b1111101 p
+1k
+0U
+b0 T
+0E
+0/
+0.
+0,
+0+
+0*
+0)
+0(
+0D
+0B
+0A
+0@
+0?
+0>
+#170
+0!
+0$
+#175
+1!
+1$
+b0 f
+0g
+1X
+1a
+1V
+1_
+1U
+b11011010 T
+1E
+1/
+1-
+1+
+1*
+1(
+1'
+1C
+1A
+1@
+1>
+1=
+#180
+0!
+0$
+#185
+1!
+1$
+15
+1P
+1K
+b11011010 f
+1g
+1V
+1_
+b11011010 p
+1l
+0U
+b0 T
+0E
+0/
+0-
+0+
+0*
+0(
+0'
+0C
+0A
+0@
+0>
+0=
+#190
+0!
+0$
+#195
+1!
+1$
+05
+0P
+0K
+b0 f
+0g
+1Y
+1b
+1V
+1_
+1Q
+1<
+1%
+#200
+0!
+0$
+#205
+1!
+1$
+b1001111 8
+b1 6
+b1001111 R
+b1001111 L
+04
+0O
+0J
+1c
+0Y
+0b
+1V
+1_
+b0 p
+0q
+1m
+b1001111 n
+0k
+0l
+0Q
+0<
+0%
+#210
+0!
+0$
+#215
+1!
+1$
+b0 8
+b0 R
+b0 L
+0c
+0X
+0a
+b1001111 [
+b1001111 d
+1V
+1_
+1Q
+1<
+1%
+#220
+0!
+0$
+#225
+1!
+1$
+b101011 8
+b10 6
+b101011 R
+b101011 L
+1c
+b0 [
+b0 d
+1V
+1_
+b101011 n
+0Q
+0<
+0%
+#230
+0!
+0$
+#235
+1!
+1$
+b0 8
+b0 R
+b0 L
+0c
+b101011 [
+b101011 d
+1V
+1_
+1Q
+1<
+1%
+#240
+0!
+0$
+#245
+1!
+1$
+b111000 8
+b11 6
+b111000 R
+b111000 L
+1c
+b0 [
+b0 d
+1V
+1_
+b111000 n
+0Q
+0<
+0%
+#250
+0!
+0$
+#255
+1!
+1$
+b0 8
+b0 R
+b0 L
+0c
+b111000 [
+b111000 d
+1V
+1_
+1Q
+1<
+1%
+#260
+0!
+0$
+#265
+1!
+1$
+b11110110 8
+b100 6
+b11110110 R
+b11110110 L
+1c
+b0 [
+b0 d
+1V
+1_
+b11110110 n
+0Q
+0<
+0%
+#270
+0!
+0$
+#275
+1!
+1$
+b0 8
+b0 R
+b0 L
+0c
+b11110110 [
+b11110110 d
+1V
+1_
+1Q
+1<
+1%
+#280
+0!
+0$
+#285
+1!
+1$
+b10011011 8
+b101 6
+b10011011 R
+b10011011 L
+1c
+b0 [
+b0 d
+1V
+1_
+b10011011 n
+0Q
+0<
+0%
+#290
+0!
+0$
+#295
+1!
+1$
+b0 8
+b0 R
+b0 L
+0c
+b10011011 [
+b10011011 d
+1V
+1_
+1Q
+1<
+1%
+#300
+0!
+0$
+#305
+1!
+1$
+b10101101 8
+b110 6
+b10101101 R
+b10101101 L
+1c
+b0 [
+b0 d
+1V
+1_
+b10101101 n
+0Q
+0<
+0%
+#310
+0!
+0$
+#315
+1!
+1$
+b0 8
+b0 R
+b0 L
+0c
+b10101101 [
+b10101101 d
+1V
+1_
+1Q
+1<
+1%
+#320
+0!
+0$
+#325
+1!
+1$
+b11000011 8
+b111 6
+b11000011 R
+b11000011 L
+1c
+b0 [
+b0 d
+1V
+1_
+b11000011 n
+0Q
+0<
+0%
+#330
+0!
+0$
+#335
+1!
+1$
+b0 8
+b0 R
+b0 L
+0c
+b11000011 [
+b11000011 d
+1V
+1_
+1Q
+1<
+1%
+#340
+0!
+0$
+#345
+1!
+1$
+b1111101 8
+17
+b0 6
+b1111101 R
+b1111101 L
+13
+1N
+1I
+1c
+b0 [
+b0 d
+1V
+1_
+b1111101 n
+1j
+0Q
+0<
+0%
+#350
+0!
+0$
+#355
+1!
+1$
+b0 8
+b0 R
+b0 L
+0c
+1W
+1`
+b1111101 [
+b1111101 d
+1V
+1_
+1Q
+1<
+1%
+#360
+0!
+0$
+#365
+1!
+1$
+19
+1S
+1M
+1c
+b0 [
+b0 d
+1V
+1_
+b0 n
+1o
+0Q
+0<
+0%
+#370
+0!
+0$
+#375
+1!
+1$
+09
+0S
+0M
+0c
+1\
+1e
+1V
+1_
+1Q
+1<
+1%
+#380
+0!
+0$
+#385
+1!
+1$
+19
+1S
+1M
+1c
+0\
+0e
+1V
+1_
+0Q
+0<
+0%
+#390
+0!
+0$
+#395
+1!
+1$
+09
+0S
+0M
+0c
+1\
+1e
+1V
+1_
+1Q
+1<
+1%
+#400
+0!
+0$
+#405
+1!
+1$
+19
+1S
+1M
+1c
+0\
+0e
+1V
+1_
+0Q
+0<
+0%
+#410
+0!
+0$
